@@ -2,11 +2,11 @@ import os
 
 # One number, one reason: the guess and why, kept as named parts so the
 # line can be checked before it is written.
-PRICE = "$48,750"
+PRICE = "$46,250"
 DATE = "Dec 18"
 REASON = (
-    "ETF inflows turned positive (+$571M after six outflow weeks), "
-    "so dip-buying grinds it toward $50k resistance."
+    "ETF outflows hit $289M Dec 14 and BTC dipped to $43,629, "
+    "so a weak bounce stalls below $47k resistance."
 )
 
 LINE = f"BTC {PRICE} next Friday {DATE}: {REASON}"
